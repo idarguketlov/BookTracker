@@ -1,0 +1,10 @@
+[
+  "tests/test_book_service.py::test_filter_by_genre_and_pages_combined",
+  "tests/test_book_service.py::test_filter_sort_desc",
+  "tests/test_book_service.py::test_validate_empty_field_raises",
+  "tests/test_book_service.py::test_validate_pages_must_be_number",
+  "tests/test_book_service.py::test_validate_pages_must_be_positive",
+  "tests/test_storage_service.py::test_load_corrupted_json_returns_empty_list",
+  "tests/test_storage_service.py::test_load_missing_file_returns_empty_list",
+  "tests/test_storage_service.py::test_save_and_load_books"
+]
